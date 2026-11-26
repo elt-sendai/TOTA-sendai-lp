@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# 公開URL確定後に Sitemap: https://OWNER.github.io/tota-hair-lp/sitemap.xml を設定。
+````
